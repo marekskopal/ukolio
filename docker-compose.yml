@@ -133,7 +133,7 @@ services:
             - ukolio_data:/var/lib/mysql
 
     adminer:
-        image: adminer:6.3.2
+        image: adminer:6.3.4
         restart: unless-stopped
         networks:
             - frontend
